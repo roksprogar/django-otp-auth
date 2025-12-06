@@ -1,0 +1,6 @@
+# Ignore potential python artifacts
+**/*.pyc
+**/__pycache__/
+**/.venv/
+**/env/
+**/.git/
