@@ -1,6 +1,6 @@
-# Ignore potential python artifacts
-**/*.pyc
-**/__pycache__/
-**/.venv/
-**/env/
-**/.git/
+# Ignore git
+.git/
+.gitignore
+
+# Env files
+.env*
