@@ -88,7 +88,7 @@ EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'user@example.com'
 EMAIL_HOST_PASSWORD = 'password'
-DEFAULT_FROM_EMAIL = 'Your App <noreply@example.com>'
+DEFAULT_FROM_EMAIL = 'Your App <info@example.com>'
 ```
 
 ### 4. Optional Settings
