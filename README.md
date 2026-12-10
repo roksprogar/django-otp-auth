@@ -201,6 +201,12 @@ To run tests locally using `uv`:
 uv run pytest
 ```
 
+To run the tests on every supported Python version (3.10–3.14), each with both the oldest and the newest dependency versions allowed, as CI does (Docker):
+
+```bash
+make test-all
+```
+
 ### Running Checks
 
 To run linting checks (ruff) using Docker:
